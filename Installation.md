@@ -39,6 +39,7 @@ To add a license key:
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/Screenshot-24-650x63.png)
 
 2. Paste the license key into input field for your product.
+
 3. Save settings to activate your product.
 
 
@@ -49,7 +50,7 @@ To update your product:
 
 1. Go to Dashboard > Updates
 2. Select your product under Plugins/Themes
-3.Click the update button
+3. Click the update button
 
 When updating plugins and themes, your files will be overwritten. We recommend backing up your files, and using child themes for modifications.
 
