@@ -2,5 +2,5 @@
 
 ### Intro
 * [[Home]]
-* [[Installation]]
-* [[Translating]]
+* [Installation](Avalon-Installation)
+* [Translating](Translating-Avalon)
