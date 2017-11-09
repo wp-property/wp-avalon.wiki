@@ -1,4 +1,4 @@
-###Welcome to the Avalon wiki!
+### Welcome to the Avalon wiki!
 
 We designed our Avalon WordPress theme especially for [WP-Property plugin](https://www.usabilitydynamics.com/product/wp-property). It has responsive style layouts so that it can be displayed nicely in any device, desktop or mobile. Customizable sidebars and different widgets to suit every taste. All colors from the site are also customizable to fit your brand's colors. Please note that you will not get any notifications for updates of this theme. Please check the link 
 
@@ -10,8 +10,7 @@ We designed our Avalon WordPress theme especially for [WP-Property plugin](https
 *   Let's you upload a custom logo
 *   Add your contact and company information
 *   Available for localization
-*   Basic free support included
-*   Compatible with [WP-Property](https://www.usabilitydynamics.com/product/wp-property) pluigin and all it's [add-ons](https://www.usabilitydynamics.com/product/wp-property#addons)
+*  Compatible with [WP-Property](https://www.usabilitydynamics.com/product/wp-property) pluigin and all it's [add-ons](https://www.usabilitydynamics.com/product/wp-property#addons)
 *   Useful Sidebars and widgets available
 *   Adjust the theme to fit your brand's colors
 *   Fully Responsive
