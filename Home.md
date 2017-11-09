@@ -1,6 +1,6 @@
 ### Welcome to the Avalon wiki!
 
-We designed our Avalon WordPress theme especially for [WP-Property plugin](https://www.usabilitydynamics.com/product/wp-property). It has responsive style layouts so that it can be displayed nicely in any device, desktop or mobile. Customizable sidebars and different widgets to suit every taste. All colors from the site are also customizable to fit your brand's colors. Please note that you will not get any notifications for updates of this theme. Please check the link 
+We designed our Avalon WordPress theme especially for [WP-Property plugin](https://www.usabilitydynamics.com/product/wp-property). It has responsive style layouts so that it can be displayed nicely in any device, desktop or mobile. Customizable sidebars and different widgets to suit every taste. All colors from the site are also customizable to fit your brand's colors. Please note that you will not get any notifications for updates of this theme. Please check updates on this page. 
 
 
 ### Main Features:
