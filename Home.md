@@ -60,6 +60,5 @@ Useful Sidebars and widgets available. Easy to find and set up all them in Custo
 
 ### Adjust the theme to fit your brand's colors
 
-Here is the list of available blocks to set up colors on your site and some examples at right:
-
+Here is the list of available blocks to set up colors on your site:
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/avalon-colors-customizer2.png)
