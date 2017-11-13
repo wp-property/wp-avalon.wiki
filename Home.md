@@ -63,11 +63,3 @@ Useful Sidebars and widgets available. Easy to find and set up all them in Custo
 Here is the list of available blocks to set up colors on your site and some examples at right:
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/avalon-colors-customizer2.png)
-
-###Some examples of Theme Color scheme:
-
-Example 1
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/avalon-color-scheme3.png)
-
-Example 2
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/avalon-color-scheme4.png)
