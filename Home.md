@@ -62,4 +62,4 @@ Useful Sidebars and widgets available. Easy to find and set up all them in Custo
 
 Here is the list of available blocks to set up colors on your site:
 
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/avalon-colors-customizer2.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2017/11/ac356845-avalon-color-settings.png)
