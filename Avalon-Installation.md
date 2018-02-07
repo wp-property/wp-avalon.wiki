@@ -1,4 +1,4 @@
-After you have downloaded a theme, visit your UD Account. You will find download links for purchased products. Download them to your computer and Upload as new plugin on your site. See screenshots below.
+After you have downloaded a theme, visit your UD Account. You will find download links for products. Download them to your computer and Upload as new theme on your site. See screenshots below.
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/dcab0b93c1a44436ad8fea08990bc1c7.png)
 
@@ -29,7 +29,7 @@ This notification means that you need to activate license key or you won't get u
 
 #Adding License Keys
 
-On the Licenses admin screen, you should see all your installed products, with an option to add your license key for purchased product.
+On the Licenses admin screen, you should see all your installed products, with an option to add your license key for product.
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/Screenshot-22.png)
 
@@ -56,13 +56,8 @@ When updating plugins and themes, your files will be overwritten. We recommend b
 
 ##Terms of use 
 
-Products do not have a limit of usage. Obtaining a license gives you an ability to update an add-on or a theme within one year after purchase. You will still have the ability to use purchased product after one year , when it expires, however updates will not be available any more. To receive updates after one year you will need to repurchase the product. (We are providing discounts for renewals )
+Products do not have a limit of usage. Obtaining a license gives you an ability to update theme within one year after download. You will still have the ability to use theme after one year, when it expires, however, updates will not be available anymore. To receive updates after one year, you will need to redownload the product. 
 
-For users who upgraded products from old version updates will be available till  August 3rd, 2016.
-
-Old licenses management will be available for old versions of plugins or themes.
-
-Please note that if you deactivate your license after the expired period, you wonâ€™t have the ability to activate it again.
 
 ##Moving licenses
 
@@ -76,4 +71,4 @@ Then you can reactivate the same license by going to your other WordPress siteâ€
 
 ##Customization
 
-Please also note that we do not support our products if the code was customized directly. After update you will lose your plugin customization. If you need to customize some template in our plugin, you will need to copy  template to the root theme folder and only there customize it.
+Please also note that we do not support our products if the code was customized directly. After update, you will lose your plugin customization. If you need to customize some template in our plugin, you will need to copy template to the root theme folder and only there customize it.
