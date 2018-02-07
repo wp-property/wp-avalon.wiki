@@ -1,4 +1,4 @@
-After you purchased the product, visit your UD Account. You will find download links for purchased products. Download them to your computer and Upload as new plugin on your site. See screenshots below.
+After you have downloaded a theme, visit your UD Account. You will find download links for purchased products. Download them to your computer and Upload as new plugin on your site. See screenshots below.
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/dcab0b93c1a44436ad8fea08990bc1c7.png)
 
